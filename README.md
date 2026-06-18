@@ -46,5 +46,5 @@ Body:
 }
 ```
 
-## Interview Explanation
+## Explanation
 I built this project to demonstrate my understanding of RAG. The system converts the question and documents into simple vector representations, calculates similarity, retrieves the most relevant documents, and then creates an answer using that context. In production, I would replace the simple word-count vectors with real embeddings and use a vector database such as FAISS, ChromaDB, Pinecone, or Qdrant.
