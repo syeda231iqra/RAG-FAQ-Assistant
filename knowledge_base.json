@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Voice AI Pipeline",
+    "text": "A voice AI assistant takes user speech, converts it into text using speech-to-text, sends the text to an LLM or RAG pipeline, generates a response, and converts the response back into voice using text-to-speech."
+  },
+  {
+    "id": 2,
+    "title": "RAG",
+    "text": "Retrieval-Augmented Generation helps an AI system answer using relevant documents or knowledge base content before generating the final response."
+  },
+  {
+    "id": 3,
+    "title": "Embeddings",
+    "text": "Embeddings convert text into numerical vectors that represent meaning. Similar sentences usually have similar vector representations."
+  },
+  {
+    "id": 4,
+    "title": "Vector Search",
+    "text": "Vector search compares the embedding of a user query with stored document embeddings to find documents with similar meaning."
+  },
+  {
+    "id": 5,
+    "title": "Latency",
+    "text": "Voice AI latency can be reduced using streaming STT and TTS, WebSockets, faster models, caching, optimized prompts, and fewer unnecessary retrieval steps."
+  },
+  {
+    "id": 6,
+    "title": "FastAPI",
+    "text": "FastAPI is a modern Python web framework used to build APIs. It is useful for AI applications because it is simple, fast, and supports async operations and WebSockets."
+  }
+]
